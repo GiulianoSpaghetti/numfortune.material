@@ -12,11 +12,11 @@
     <PackageVersion Include="Avalonia.Desktop" Version="12.2.0" />
     <PackageVersion Include="AvaloniaUI.DiagnosticsSupport" Version="2.2.3" />
     <PackageVersion Include="DialogHost.Avalonia" Version="0.12.4" />
-    <PackageVersion Include="HarfBuzzSharp" Version="14.4.0.200" />
-    <PackageVersion Include="HarfBuzzSharp.NativeAssets.Linux" Version="14.4.0.200" />
-    <PackageVersion Include="HarfBuzzSharp.NativeAssets.MacOS" Version="14.4.0.200" />
-    <PackageVersion Include="HarfBuzzSharp.NativeAssets.WebAssembly" Version="14.4.0.200" />
-    <PackageVersion Include="HarfBuzzSharp.NativeAssets.Win32" Version="14.4.0.200" />
+    <PackageVersion Include="HarfBuzzSharp" Version="15.0.0" />
+    <PackageVersion Include="HarfBuzzSharp.NativeAssets.Linux" Version="15.0.0" />
+    <PackageVersion Include="HarfBuzzSharp.NativeAssets.MacOS" Version="15.0.0" />
+    <PackageVersion Include="HarfBuzzSharp.NativeAssets.WebAssembly" Version="15.0.0" />
+    <PackageVersion Include="HarfBuzzSharp.NativeAssets.Win32" Version="15.0.0" />
     <PackageVersion Include="Material.Avalonia" Version="3.22.0" />
     <PackageVersion Include="Material.Icons" Version="3.0.2" />
     <PackageVersion Include="Material.Icons.Avalonia" Version="3.0.2" />
@@ -24,12 +24,12 @@
     <PackageVersion Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.15" />
     <PackageVersion Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.15" />
     <PackageVersion Include="Microsoft.IO.RecyclableMemoryStream" Version="4.0.1" />
-    <PackageVersion Include="ReactiveUI" Version="28.0.0" />
+    <PackageVersion Include="ReactiveUI" Version="28.1.0" />
     <PackageVersion Include="ReactiveUI.Avalonia" Version="12.1.9" />
-    <PackageVersion Include="SkiaSharp" Version="4.157.0" />
-    <PackageVersion Include="SkiaSharp.NativeAssets.Linux" Version="4.157.0" />
-    <PackageVersion Include="SkiaSharp.NativeAssets.WebAssembly" Version="4.157.0" />
-    <PackageVersion Include="Splat" Version="22.0.1" />
+    <PackageVersion Include="SkiaSharp" Version="4.158.0" />
+    <PackageVersion Include="SkiaSharp.NativeAssets.Linux" Version="4.158.0" />
+    <PackageVersion Include="SkiaSharp.NativeAssets.WebAssembly" Version="4.158.0" />
+    <PackageVersion Include="Splat" Version="22.1.1" />
     <PackageVersion Include="Tmds.DBus.Protocol" Version="0.95.2" />
   </ItemGroup>
 </Project>
