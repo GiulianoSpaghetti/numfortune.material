@@ -7,6 +7,9 @@
 A fortune's teller for windows and linux in avalonia dialect material of Google.
 This is the first project does not use the google's xaml stylesheet, but use the reactive ui of avalonia (it's read multitrheaded)·
 
+# How obtain latest libraries between ricompilations (italian)
+https://www.youtube.com/watch?v=-h6lYc9GolA
+
 
 ## How to get
 
